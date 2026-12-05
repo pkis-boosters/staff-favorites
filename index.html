@@ -1,7 +1,6 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Parkside Staff Favorites 2026-27</title>
 <style>
-:root{--bg:#f6f5f1;--card:#fff;--ink:#1d2433;--mute:#626b7d;--line:#e1ded5;--ac:#1f4e8c;--warn:#fdecea;--wink:#8c2318}
-@media(prefers-color-scheme:dark){:root{--bg:#12151c;--card:#1c212c;--ink:#e9ecf3;--mute:#9ba4b7;--line:#2e3545;--ac:#8db8f5;--warn:#3d1f1d;--wink:#ffb4aa}}
+:root{color-scheme:dark;--bg:#000;--card:#101210;--ink:#f1f5f1;--mute:#9aa89d;--line:#1f3a27;--ac:#2fd35f;--warn:#0d2a16;--wink:#c5f7d3}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif}
 main{max-width:1100px;margin:auto;padding:20px 14px}h1{margin:0;color:var(--ac);font-size:1.6rem}.sub{color:var(--mute);margin:4px 0 16px}
 .f{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
@@ -10,10 +9,10 @@ select,input,button{font:inherit;color:var(--ink);background:var(--card);border:
 .chips button[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:var(--bg)}
 #count{color:var(--mute)}#list{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));align-items:start}
 #list.one{grid-template-columns:minmax(0,680px)}
-article{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;overflow-wrap:anywhere}
+article{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--ac);border-radius:12px;padding:14px;overflow-wrap:anywhere}
 h2{margin:0;font-size:1.15rem}.pos{color:var(--mute);margin-bottom:8px}
-dl{margin:0}dt{font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);margin-top:9px}dd{margin:1px 0 0}
-.extra dd{background:var(--warn);color:var(--wink);padding:4px 8px;border-radius:6px}a{color:var(--ac)}
+dl{margin:0}dt{font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--ac);margin-top:9px}dd{margin:1px 0 0}
+.extra dd{background:var(--warn);color:var(--wink);padding:4px 8px;border-radius:6px}a{color:var(--ac)}:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
 </style></head><body><main>
 <h1>Parkside Staff Favorites</h1><div class="sub">2026–27 school year</div>
 <div class="f"><select id="who" aria-label="Staff member"></select><select id="grp" aria-label="Role"></select><input id="q" type="search" placeholder="Search, e.g. Starbucks, tulips" aria-label="Search"></div>
